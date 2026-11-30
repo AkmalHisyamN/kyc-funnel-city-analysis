@@ -4,6 +4,6 @@ Exploratory data analysis of customer **KYC (Know Your Customer)** verification 
 
 ## Overview 
 - **Funnel Statuses:** `verified`, `pending`, `rejected`, and `unverified` (`unverified` is analyzed separately as initiation before verification review).
- **Notebook:** [`kyc_funnel_analysis.ipynb`](kyc_funnel_analysis.ipynb)
+- **Notebook:** [`kyc_funnel_analysis.ipynb`](kyc_funnel_analysis.ipynb)
 
 ## Key Visual & Insights
