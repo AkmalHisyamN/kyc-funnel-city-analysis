@@ -8,4 +8,4 @@ Exploratory data analysis of customer **KYC (Know Your Customer)** verification 
 
 ## Key Visual & Insights
 ### 1. Customer Status Distribution
-![Customer Status Distribution]
+![Customer Status Distribution](images/status_nasabah.png)
