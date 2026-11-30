@@ -17,3 +17,4 @@ Jakarta (57), Surabaya (32), and Bandung (21) record the highest absolute counts
 
 ### 3. `verified` Ratio Across Cities
 ![Verified Ratio Across Cities](images/verified_ratio.png)
+Across cities, verification ratios vary widely around the ** 78.1%** cross-city average, with **Depok** leading at the top (`93.8%`) and **Bogor** at the bottom (`15.9%
