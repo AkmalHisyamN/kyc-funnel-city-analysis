@@ -14,3 +14,6 @@ Exploratory data analysis of customer **KYC (Know Your Customer)** verification 
 ### 2. `verified` vs. `pending + rejected` Comparison
 ![Verified vs Pending and Rejected](images/verified-pending+rejected.png)
 Jakarta (57), Surabaya (32), and Bandung (21) record the highest absolute counts of `pending + rejected` cases, which also aligns with their high `verified` volumes (212, 101, and 89 respectively), highlighting the volume heavily concentrated in major cities
+
+### 3. `verified` Ratio Across Cities
+![Verified Ratio Across Cities](images/verified_ratio.png)
