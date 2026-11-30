@@ -7,3 +7,5 @@ Exploratory data analysis of customer **KYC (Know Your Customer)** verification 
 - **Notebook:** [`kyc_funnel_analysis.ipynb`](kyc_funnel_analysis.ipynb)
 
 ## Key Visual & Insights
+### 1. Customer Status Distribution
+![Customer Status Distribution]
