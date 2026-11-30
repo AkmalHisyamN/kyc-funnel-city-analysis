@@ -16,7 +16,7 @@ Exploratory data analysis of customer **KYC (Know Your Customer)** verification 
 Jakarta (57), Surabaya (32), and Bandung (21) record the highest absolute counts of `pending + rejected` cases, which also aligns with their high `verified` volumes (212, 101, and 89 respectively), highlighting the volume heavily concentrated in major cities
 
 ### 3. `verified` Ratio Across Cities
-![Verified Ratio Across Cities](images/verified_ratio.png)
+![Verified Ratio Across Cities](images/verified-ratio.png)
 Across cities, `verified` ratios very noticeably around the **78.1%** cross-city average, with **Depok** leading at **93.8** and **Bogor** at the bottom with **54.5%**. Several cities outperform the average, led by **Palembang** (`92.9%`), **Balikpapan** (`90.0%`), **Tangerang** (`87.7%`), **Makassar & Pekanbaru** (`85.7%`), followed by **Bandung** (`80.9%`), **Bekasi** (`80.0%`), **Jakarta** (`78.8%`), and **Semarang** (`78.4%`)-whereas cities below the mean such as **Bogor** (`54.5%`) and etc, indicate higher relative friction in completing verification. Paired with the volume comparison in the previous chart, high-activity cities drive large raw counts, while lower-ratio cities highlight where verification efficiency can be improved the most.
 
 ## Recommendations 
