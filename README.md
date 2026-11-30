@@ -9,6 +9,7 @@ Exploratory data analysis of customer **KYC (Know Your Customer)** verification 
 ## Key Visual & Insights
 ### 1. Customer Status Distribution
 ![Customer Status Distribution](images/status_nasabah.png)
+
 `Pending` and `Rejected` statuses are grouped under the active verification process. While there 31.7% successfully complete verification, `pending` and `rejected` combined account for ~46.1% of total potential acquisition-highlighting a substantial bottleneck before full verification.
 
 ### 2. `verified` vs. `pending + rejected` Comparison
