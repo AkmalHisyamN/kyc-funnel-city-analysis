@@ -17,4 +17,9 @@ Jakarta (57), Surabaya (32), and Bandung (21) record the highest absolute counts
 
 ### 3. `verified` Ratio Across Cities
 ![Verified Ratio Across Cities](images/verified_ratio.png)
-Across cities, verification ratios vary widely around the ** 78.1%** cross-city average, with **Depok** leading at the top (`93.8%`) and **Bogor** at the bottom (`15.9%
+Across cities, `verified` ratios very noticeably around the **78.1%** cross-city average, with **Depok** leading at **93.8** and **Bogor** at the bottom with **54.5%**. Several cities outperform the average, led by **Palembang** (`92.9%`), **Balikpapan** (`90.0%`), **Tangerang** (`87.7%`), **Makassar & Pekanbaru** (`85.7%`), followed by **Bandung** (`80.9%`), **Bekasi** (`80.0%`), **Jakarta** (`78.8%`), and **Semarang** (`78.4%`)-whereas cities below the mean such as **Bogor** (`54.5%`) and etc, indicate higher relative friction in completing verification. Paired with the volume comparison in the previous chart, high-activity cities drive large raw counts, while lower-ratio cities highlight where verification efficiency can be improved the most.
+
+## Recommendations 
+- **Investigate verification friction:** Audit `pending` queues and `rejected` reason-especially in lower-ratio cities such as **Bogor**, **Padang**, **Malang**, and **Bali** to identify wheter bottlenecks stem from document quality, user onboarding friction, or manual review delays.
+- **Keep funnel stage distinct:** Track `unverified` initiation drop-offs separately from active verification so pre-review drop-off is not confused with verification bottlenecks.
+- **Pair ratios with volume context:** Evaluate verification ratios alongside total applicant and `pending + rejected` counts so prioritization balances high-volume hubs with severe percentage outliers.
